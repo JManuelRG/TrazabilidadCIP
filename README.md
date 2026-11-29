@@ -10,7 +10,6 @@ Dr. José Manuel Rivera Garnica
 
 Script en Python que lee la exportación de una bitácora digital (aplicación en **Power Apps** con lista de **SharePoint**) y genera un **reporte PDF** con indicadores de uso, calidad de los datos, retorno de tanques, análisis estadístico exploratorio y el cumplimiento del objetivo de eficiencia del proceso de limpieza en sitio (CIP).
 
-> **Importante:** este repositorio contiene solo el código. Los datos reales de la planta y los reportes generados **no deben subirse** (ver [Privacidad y confidencialidad](#privacidad-y-confidencialidad)).
 
 ---
 
