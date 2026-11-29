@@ -1,5 +1,8 @@
 # Reporte automatizado de la bitácora digital de tanques móviles
 
+Dalia Itzel Coss López
+Dr. José Manuel Rivera Garnica
+
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![Salida](https://img.shields.io/badge/salida-PDF-1F4E79)
 ![Estado](https://img.shields.io/badge/estado-en%20desarrollo-orange)
@@ -303,24 +306,16 @@ flowchart LR
 - La hora de registro se toma tal como viene en la base; no se verifica contra el proceso físico.
 - El análisis estadístico es exploratorio y no corrige por comparaciones múltiples.
 
-## Privacidad y confidencialidad
-
-La exportación contiene nombres de usuarios, horarios de operación y datos de una planta industrial. Antes de publicar el repositorio:
-
-- **No subas** el archivo `.xlsx` ni los PDF generados. El `.gitignore` incluido los excluye.
-- Deja `ALIAS_USUARIOS = {}` o usa nombres ficticios: no publiques nombres reales de personas.
-- Revisa que `INDICADORES_OBJ4` y `TIEMPO_CONSULTA` no contengan cifras internas de la organización, o conserva el repositorio como **privado**.
-- Si ya subiste algún dato por error, no basta con borrarlo en un commit nuevo: queda en el historial. Reescribe el historial (por ejemplo con `git filter-repo`) o crea el repositorio de nuevo.
 
 ## Autoría, licencia y contribuciones
 
 - **Autor:** Dr. José Manuel Rivera Garnica, Jefe de Carrera de Ingeniería Biotecnológica, UPIIG-IPN.
-- **Colaboradores y asesores:** *[agregar]*
-- **Licencia:** *[definir, por ejemplo MIT o CC BY 4.0, según las políticas de la institución y de la empresa]*
+- **Colaboradores y asesores:** *Dalia Itzel Coss López*
+- **Licencia:** *MIT*
 
 Las contribuciones son bienvenidas: abre un *issue* para proponer cambios o un *pull request* con una descripción clara. Para citar este trabajo:
 
 ```text
 Rivera Garnica, J. M. (2026). Reporte automatizado de la bitácora digital de tanques móviles
-[Software]. https://github.com/<usuario>/<repositorio>
+[Software]. https://github.com/JManuelRG/TrazabilidadCIP/
 ```
